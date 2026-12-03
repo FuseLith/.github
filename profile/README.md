@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="./assets/banner.png" alt="Fuselith" width="920" />
+  <img src="./assets/banner.png" alt="Fuselith" width="960" />
 </p>
 
 <p align="center">
